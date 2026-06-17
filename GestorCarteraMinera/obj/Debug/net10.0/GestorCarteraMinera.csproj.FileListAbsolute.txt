@@ -1,0 +1,14 @@
+C:\Users\Carlo\Documents\Visual Studio 18\repos\T3\GestorCarteraMinera\bin\Debug\net10.0\GestorCarteraMinera.exe
+C:\Users\Carlo\Documents\Visual Studio 18\repos\T3\GestorCarteraMinera\bin\Debug\net10.0\GestorCarteraMinera.deps.json
+C:\Users\Carlo\Documents\Visual Studio 18\repos\T3\GestorCarteraMinera\bin\Debug\net10.0\GestorCarteraMinera.runtimeconfig.json
+C:\Users\Carlo\Documents\Visual Studio 18\repos\T3\GestorCarteraMinera\bin\Debug\net10.0\GestorCarteraMinera.dll
+C:\Users\Carlo\Documents\Visual Studio 18\repos\T3\GestorCarteraMinera\bin\Debug\net10.0\GestorCarteraMinera.pdb
+C:\Users\Carlo\Documents\Visual Studio 18\repos\T3\GestorCarteraMinera\obj\Debug\net10.0\GestorCarteraMinera.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Carlo\Documents\Visual Studio 18\repos\T3\GestorCarteraMinera\obj\Debug\net10.0\GestorCarteraMinera.AssemblyInfoInputs.cache
+C:\Users\Carlo\Documents\Visual Studio 18\repos\T3\GestorCarteraMinera\obj\Debug\net10.0\GestorCarteraMinera.AssemblyInfo.cs
+C:\Users\Carlo\Documents\Visual Studio 18\repos\T3\GestorCarteraMinera\obj\Debug\net10.0\GestorCarteraMinera.csproj.CoreCompileInputs.cache
+C:\Users\Carlo\Documents\Visual Studio 18\repos\T3\GestorCarteraMinera\obj\Debug\net10.0\GestorCarteraMinera.dll
+C:\Users\Carlo\Documents\Visual Studio 18\repos\T3\GestorCarteraMinera\obj\Debug\net10.0\refint\GestorCarteraMinera.dll
+C:\Users\Carlo\Documents\Visual Studio 18\repos\T3\GestorCarteraMinera\obj\Debug\net10.0\GestorCarteraMinera.pdb
+C:\Users\Carlo\Documents\Visual Studio 18\repos\T3\GestorCarteraMinera\obj\Debug\net10.0\GestorCarteraMinera.genruntimeconfig.cache
+C:\Users\Carlo\Documents\Visual Studio 18\repos\T3\GestorCarteraMinera\obj\Debug\net10.0\ref\GestorCarteraMinera.dll

@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../GestorCarteraMinera.Tests/GestorCarteraMinera.Tests.csproj" />
+  <Project Path="GestorCarteraMinera.csproj" />
+</Solution>
